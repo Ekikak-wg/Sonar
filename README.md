@@ -66,5 +66,5 @@ Sonar находится в активной разработке. Целева�
 
 <p align="center">
   <b>Sonar</b><br />
-  <sub>Сделано <a href="https://github.com/erteterya">erteterya</a> · Chromium / Electron · Windows</sub>
+  <sub>Сделано <a href="https://github.com/Ekikak-wg">Ekikak-wg</a> · Chromium / Electron · Windows</sub>
 </p>
