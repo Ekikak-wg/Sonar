@@ -1,63 +1,45 @@
 <p align="center">
-  <img src=".github/assets/cover.svg" alt="Sonar — браузер в твоём ритме" width="100%" />
+  <img src=".github/assets/sonar-orbit.svg" alt="Sonar — свои вкладки, свой ритм" width="100%" />
 </p>
 
 <p align="center">
-  Браузер для Windows на базе Chromium.<br />
-  Свои пространства, любимые сервисы рядом и интерфейс, который можно настроить под себя.
+  <a href="https://sonar.ekikak.ru/">Сайт</a>　·　<a href="#оформление">Оформление</a>　·　<a href="https://github.com/Ekikak-wg/Sonar/releases">Все версии</a>　·　<a href="#обратная-связь">Обратная связь</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/erteterya/Sonar/releases">Релизы</a> ·
-  <a href="#внутри-sonar">Возможности</a> ·
-  <a href="#твой-браузер-твой-вид">Скриншоты</a> ·
-  <a href="https://github.com/erteterya/Sonar/issues/new/choose">Обратная связь</a>
-</p>
+## Скачать Sonar
 
----
+| Платформа | Версия | Загрузка |
+| :--- | :--- | :--- |
+| **Windows x64** | [![Windows](https://img.shields.io/github/v/release/Ekikak-wg/Sonar?label=Windows&color=9165cb&style=flat-square)](https://github.com/Ekikak-wg/Sonar/releases/latest) | [Установщик](https://sonar.ekikak.ru/download.html?file=setup)　[Portable ZIP](https://sonar.ekikak.ru/download.html?file=portable) |
+| **Windows x64** | [![Beta](https://img.shields.io/github/v/release/Ekikak-wg/Sonar-beta?label=Beta&color=9165cb&style=flat-square)](https://github.com/Ekikak-wg/Sonar-beta/releases/latest) | [Тестовая версия и список изменений](https://github.com/Ekikak-wg/Sonar-beta/releases/latest) |
+| **Android** | [![Android](https://img.shields.io/github/v/release/Ekikak-wg/Sonar-android?label=Android&color=9165cb&style=flat-square)](https://github.com/Ekikak-wg/Sonar-android/releases/latest) | [Скачать APK](https://sonar.ekikak.ru/download.html?file=apk) |
 
-## Твой браузер, твой вид
+## Оформление
 
-Sonar 0.4.54 Beta · Windows · 2558 × 1600. Нажмите на снимок, чтобы открыть оригинал.
+На снимках одна и та же стартовая страница Sonar 0.4.54 Beta на Windows. Нажмите на изображение, чтобы открыть оригинал в разрешении 2558 × 1600.
 
 ### Тёмная тема
 
-[![Sonar в тёмной теме](.github/assets/theme-dark.png)](.github/assets/theme-dark.png)
+[![Тёмная тема Sonar с фиолетовой сетью на стартовой странице](.github/assets/theme-dark.png)](.github/assets/theme-dark.png)
 
 ### Светлая тема
 
-[![Sonar в светлой теме](.github/assets/theme-light.png)](.github/assets/theme-light.png)
+[![Светлая тема Sonar с той же раскладкой вкладок и панелей](.github/assets/theme-light.png)](.github/assets/theme-light.png)
 
-## Внутри Sonar
+## Возможности на компьютере
 
-Sonar объединяет привычные инструменты браузера с гибким оформлением. Можно разделить вкладки по задачам, держать сервисы в боковой панели и выбрать удобный вид рабочего окна.
+**Пространства.** Держите рабочие вкладки в одном наборе, а личные — в другом. Переключайтесь между ними целиком.
 
-| | Что можно делать |
-| :--- | :--- |
-| **Пространства** | Разделять наборы вкладок для работы, учёбы и личных дел. |
-| **Боковая панель** | Открывать сервисы рядом с текущей страницей и настраивать расположение панели. |
-| **Оформление** | Выбирать светлые и тёмные темы, менять цвета, форму элементов и фон новой вкладки. |
-| **Новая вкладка** | Пользоваться поиском, часами и таймером для сосредоточенной работы. |
-| **Профили** | Создавать отдельных пользователей со своими настройками и данными браузера. |
-| **Повседневные инструменты** | Работать с закладками, историей, загрузками и PDF в одном приложении. |
+**Боковая панель.** Открывайте мессенджеры и музыку рядом с текущей страницей. Вкладки можно расположить сверху, слева или справа.
 
-## Релизы
+**Видео поверх окон.** Настройте прозрачность мини-плеера и закрепите его, чтобы нажатия проходили к окну под ним.
 
-Sonar находится в активной разработке. Целевая платформа — **Windows x64**.
+**Стартовая страница.** Выберите оформление поиска, добавьте закладки и настройте размер значков.
 
-Опубликованные сборки и заметки к ним доступны в разделе [Releases](https://github.com/erteterya/Sonar/releases). Если раздел пуст, публичная сборка ещё не опубликована.
+## Обратная связь
 
-Этот репозиторий пока служит страницей проекта и местом для обратной связи. Исходный код браузера здесь ещё не размещён.
+[Сообщить об ошибке](https://github.com/Ekikak-wg/Sonar/issues/new?template=bug_report.yml)　·　[Предложить функцию](https://github.com/Ekikak-wg/Sonar/issues/new?template=feature_request.yml)
 
-## Помочь проекту
+Если что-то не работает, укажите версию браузера, систему и шаги для повторения. Перед отправкой снимка скройте личные данные.
 
-- **Нашёл ошибку?** [Создай отчёт](https://github.com/erteterya/Sonar/issues/new?template=bug_report.yml): укажи версию Sonar, версию Windows и шаги, после которых возникает проблема.
-- **Есть идея?** [Предложи улучшение](https://github.com/erteterya/Sonar/issues/new?template=feature_request.yml): расскажи, какую задачу оно поможет решить.
-- **Хочешь следить за развитием?** Добавь репозиторий в избранное или включи уведомления о релизах через Watch.
-
----
-
-<p align="center">
-  <b>Sonar</b><br />
-  <sub>Сделано <a href="https://github.com/Ekikak-wg">Ekikak-wg</a> · Chromium / Electron · Windows</sub>
-</p>
+[Политика конфиденциальности](https://sonar.ekikak.ru/privacy.html)　·　[Условия использования](https://sonar.ekikak.ru/terms.html)
